@@ -1,1 +1,9 @@
-{ "dns": "[http://superflash.ovh:80]", "version": "1.0", "url_apk": "", "": "Nueva versión disponible" }
+{
+  "dns": [
+    "http://superflash.ovh:80"
+  ],
+  "version": "1.0",
+  "url_apk": "",
+  "mensaje": ""
+}
+

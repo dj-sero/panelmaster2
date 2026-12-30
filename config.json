@@ -1,6 +1,7 @@
 {
   "dns": [
-    "https://sg-365.icu:8443"
+    "https://sg-365.icu",
+    "http://sg-365.icu"
   ],
   "version": "1.0",
   "url_apk": "",
